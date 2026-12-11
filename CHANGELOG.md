@@ -1,4 +1,5 @@
 # Changelog
 
-## 0.4.0
-- pet improvements batch 3
+## Sprint 5027 (2026-12-11 07:46)
+- treat dispenser: notifications service hardening
+- Retry policy aligned with platform defaults
